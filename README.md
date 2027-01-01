@@ -11,7 +11,7 @@ Hi, I'm **Pyie Sone**. I'm a Forward Deployed Engineer at HI-LITE Digital.AI and
 
 <p align="center">
   <a href="https://hirememaybe.liewjiaen.com/?demo#discover"><img src="./assets/card-hire-me-maybe.png" width="49%" alt="Hire Me Maybe. 1st place, Youth Impact Hack 2026, Youth Employability track. A swipe-style app that helps young people explore careers and close skill gaps."></a>
-  <a href="https://github.com/Pskm12E/Fitz"><img src="./assets/card-fitz.png" width="49%" alt="Fitz. 1st place, Agnes AI Hackathon 2026. An AI-powered digital wardrobe that plans outfits."></a>
+  <a href="https://github.com/nyx-ulrix/Fitz"><img src="./assets/card-fitz.png" width="49%" alt="Fitz. 1st place, Agnes AI Hackathon 2026. An AI-powered digital wardrobe that plans outfits."></a>
 </p>
 
 <p align="center">
